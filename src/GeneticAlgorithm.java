@@ -25,7 +25,7 @@ public class GeneticAlgorithm {
             sortPopulation(population);
 
             if(fitness(population.get(0)) == 0){   // Checks if the password was found in the first randomly generated generation.
-                System.out.print("Password found on first attempt " + population.get(0));
+                System.out.print("Password found on first attempt allah " + population.get(0));
             }
 
             while(!passwordFound){ // continue until the password is found
